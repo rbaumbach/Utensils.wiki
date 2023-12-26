@@ -12,3 +12,4 @@
 4. Update `iOS Deployment Target` badge in `README.md`
 5. Bump `Capsule` version in `Package.swift`
 6. Bump `Capsule` version in `Utensils.podspec`
+7. Bump `Capsule` version in `Podfile`
