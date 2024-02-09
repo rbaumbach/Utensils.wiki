@@ -11,6 +11,7 @@ Utensils Version:
 Capsule Dependency
 
 1. Update `Capsule` dependency in `Utensils.podspec`
+2. Update `Capsule` dependency in `Package.swift`
 
 iOS Deployment Target
 
