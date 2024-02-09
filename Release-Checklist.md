@@ -8,6 +8,10 @@ Utensils Version:
 
 ## Optional
 
+Capsule Dependency
+
+1. Update `Capsule` dependency in `Utensils.podspec`
+
 iOS Deployment Target
 
 1. Update `iOS Deployment Target` in project file
